@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # Muse PVP
 
 <img width="2560" height="1440" alt="muse-pvp-glitch" src="https://github.com/user-attachments/assets/44c5da35-d4ff-4b5a-ae47-37ab65f03d30" />
