@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Muse-PvP, please cite it as below."
+type: software
+title: Muse-PvP
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Muse PVP is a relay-themed, turn-based PvP-style arena prototype. The included browser demo is a local, no-login practice loop against an AI opponent. The Python modules describe the modular game architecture for future live rooms."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Muse-PvP"
+url: "https://museaibot.github.io/Muse-PvP/"
+license: MIT
+keywords:
+  - browser-game
+  - fedpromptly
+  - game
+  - html
+  - multiplayer
+  - muse-ai
+  - museai
+  - museaiagent
